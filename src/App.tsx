@@ -477,7 +477,7 @@ const BookingSection = () => {
                     </div>
                     <div>
                       <p className="text-sm opacity-60">Call for Booking</p>
-                      <p className="text-2xl font-bold text-white transition-opacity group-hover:opacity-80">+27 31 123 4567</p>
+                      <p className="text-2xl font-bold text-white transition-opacity group-hover:opacity-80">+27 84 422 4481</p>
                     </div>
                   </a>
                   <a href="https://wa.me/27712345678" target="_blank" rel="noreferrer" className="flex items-center gap-4 group cursor-pointer w-full">
@@ -486,7 +486,7 @@ const BookingSection = () => {
                     </div>
                     <div>
                       <p className="text-sm opacity-60">WhatsApp Booking</p>
-                      <p className="text-2xl font-bold text-white transition-opacity group-hover:opacity-80">+27 71 234 5678</p>
+                      <p className="text-2xl font-bold text-white transition-opacity group-hover:opacity-80">+27 84 422 4481</p>
                     </div>
                   </a>
                   <div className="flex items-center gap-4">
@@ -535,7 +535,7 @@ const ContactSection = () => {
                 <Phone className="text-brand-blue mt-1" />
                 <div className="text-lg">
                   <p className="font-bold text-brand-dark">Contact Number</p>
-                  <a href="tel:+27311234567" className="text-brand-gray hover:text-brand-blue transition-colors">+27 31 123 4567</a>
+                  <a href="tel:+27311234567" className="text-brand-gray hover:text-brand-blue transition-colors">+27 84 422 4481</a>
                 </div>
               </div>
               <div className="bg-white p-6 rounded-2xl border border-gray-100 flex items-center gap-4">

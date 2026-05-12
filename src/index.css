@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Poppins", sans-serif;
+  
+  --color-brand-blue: #0033A0; /* Royal Blue */
+  --color-brand-light: #F8FAFC;
+  --color-brand-gray: #64748B;
+  --color-brand-dark: #0F172A;
+  
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-brand-light text-brand-dark font-sans;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-semibold tracking-tight;
+  }
+}
+
+.medical-gradient {
+  background: radial-gradient(circle at 10% 20%, rgba(0, 51, 160, 0.05) 0%, transparent 50%),
+              radial-gradient(circle at 90% 80%, rgba(0, 51, 160, 0.03) 0%, transparent 50%);
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-sm;
+}
+
+@media (min-width: 900px) and (max-height: 700px) {
+  .short-screen-nav {
+    padding-top: 0.75rem !important;
+    padding-bottom: 0.75rem !important;
+  }
+
+  .nest-hero {
+    padding-top: 5.25rem;
+    padding-bottom: 2.75rem;
+    min-height: auto;
+  }
+
+  .nest-hero-grid {
+    align-items: start;
+    gap: 2rem;
+  }
+
+  .nest-hero-title {
+    font-size: clamp(3rem, 4.8vw, 4rem);
+    line-height: 0.98;
+    margin-bottom: 1rem;
+  }
+
+  .nest-hero-copy {
+    font-size: 1.125rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .nest-hero-actions {
+    gap: 0.875rem;
+  }
+
+  .nest-hero-button {
+    padding: 0.9rem 1.4rem;
+    font-size: 1rem;
+  }
+
+  .nest-hero-rating {
+    margin-top: 1.25rem;
+  }
+
+  .nest-hero-visual {
+    max-width: none;
+  }
+
+  .nest-hero-image {
+    height: 25rem;
+  }
+
+  .nest-hero-card {
+    left: 1rem;
+    bottom: -1rem;
+    padding: 0.875rem 1rem;
+  }
+
+  .smart-display-wa {
+    width: 3.5rem;
+    height: 3.5rem;
+    right: 1rem;
+    bottom: 1rem;
+  }
+}
+
+@media (min-width: 900px) and (max-height: 620px) {
+  .nest-hero {
+    padding-top: 4.75rem;
+    padding-bottom: 2rem;
+  }
+
+  .nest-hero-title {
+    font-size: clamp(2.65rem, 4.4vw, 3.4rem);
+  }
+
+  .nest-hero-copy {
+    font-size: 1rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .nest-hero-actions {
+    flex-direction: row;
+  }
+
+  .nest-hero-button {
+    padding: 0.8rem 1.2rem;
+    font-size: 0.95rem;
+  }
+
+  .nest-hero-image {
+    height: 21rem;
+  }
+
+  .nest-hero-card {
+    max-width: 13.5rem;
+  }
+
+  .smart-display-wa {
+    width: 3.25rem;
+    height: 3.25rem;
+  }
+}
